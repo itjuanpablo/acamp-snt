@@ -60,7 +60,7 @@ function doPost(e) {
     if (['PIX','Dinheiro','Crédito'].indexOf(p.payment) < 0) throw new Error('Selecione uma forma de pagamento.');
     var today = Utilities.formatDate(new Date(),'America/Sao_Paulo','yyyy-MM-dd');
     if (p.paymentDate && (!/^\d{4}-\d{2}-\d{2}$/.test(p.paymentDate) || isNaN(Date.parse(p.paymentDate)) || new Date(p.paymentDate).toISOString().slice(0,10) !== p.paymentDate || p.paymentDate > today)) throw new Error('Data de pagamento inválida.');
-    var tier = today <= '2026-11-22' ? 1 : today <= '2026-11-30' ? 2 : today <= '2026-12-06' ? 3 : 0;
+    var tier = today <= '2026-11-22' ? 1 : today <= '2026-12-06' ? 2 : today <= '2026-12-06' ? 3 : 0;
     if (!tier) throw new Error('O prazo de inscrições terminou.');
     var prices = [[120,140],[150,180],[200,220]], price = prices[tier-1][p.payment === 'Crédito' ? 1 : 0];
     lock.waitLock(10000);
