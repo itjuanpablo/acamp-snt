@@ -1,5 +1,15 @@
 # Changelog 📥
 
+## **[1.0.2] — 30/11/2026**
+
+## **Terceiro lote | Acamp Raízes**
+
+Corrigida a informação sobre o terceiro lote: ele estará disponível de **07 a 11 de dezembro de 2026, inclusive no acampamento**. Valores: **R$ 200,00 no PIX ou dinheiro** ou **R$ 220,00 no cartão, em até 5x de R$ 44,00**. O segundo lote permanece até **06/12**.
+
+A informação desta versão substitui o encerramento em 06/12 descrito na versão anterior.
+
+**Full Changelog**: https://github.com/itjuanpablo/acamp-snt/compare/v1.0.1...v1.0.2
+
 ## **[1.0.1] — 30/11/2026**
 
 ## **Inscrições | Acamp Raízes**
