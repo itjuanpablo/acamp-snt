@@ -1,4 +1,4 @@
-const tiers=[{number:1,end:'2026-11-23T00:00:00-03:00',cash:120,credit:140,installments:4},{number:2,end:'2026-12-07T00:00:00-03:00',cash:150,credit:180,installments:4},{number:3,end:'2026-12-12T00:00:00-03:00',cash:200,credit:220,installments:5}];
+const tiers=[{number:1,end:'2026-11-23T00:00:00-03:00',cash:120,credit:140,installments:4},{number:2,end:'2026-12-08T00:00:00-03:00',cash:150,credit:180,installments:4},{number:3,end:'2026-12-12T00:00:00-03:00',cash:200,credit:220,installments:5}];
 const tier=tiers.find(t=>Date.now()<new Date(t.end).getTime());
 const money=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const form=document.querySelector('form'),note=document.querySelector('#form-note');

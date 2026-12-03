@@ -1,5 +1,21 @@
 # Changelog 📥
 
+## **[1.0.3] — 03/12/2026**
+
+## **Inscricoes | Acamp Raizes**
+
+Removidas as informacoes de camiseta do formulario, da planilha e dos avisos por e-mail. Nao havera confeccao de camisetas. Os demais dados das inscricoes foram preservados.
+
+### Prazos dos lotes
+
+O **segundo lote vai ate 07/12/2026, inclusive**, com valores de **R$ 150,00 no PIX ou dinheiro** ou **R$ 180,00 no cartao, em ate 4x**.
+
+O **terceiro lote vai de 08 a 11/12/2026, inclusive no ACAMP**, com valores de **R$ 200,00 no PIX ou dinheiro** ou **R$ 220,00 no cartao, em ate 5x**. A regra do site e do Google Apps Script usa o horario de Brasilia.
+
+A confirmacao visual e a protecao contra inscricoes duplicadas continuam ativas.
+
+**Full Changelog**: https://github.com/itjuanpablo/acamp-snt/compare/v1.0.1...v1.0.3
+
 ## **[1.0.2] — 30/11/2026**
 
 ## **Terceiro lote | Acamp Raízes**
